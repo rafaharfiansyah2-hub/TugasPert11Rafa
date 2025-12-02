@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#container {
+    width: 600px;
+    margin: auto;
+    text-align: left;
+}
+
+#header {
+    text-align: center;
+}
+
+#logo {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+.judul-kampus {
+    margin: 0;
+}
+
+.alamat {
+    margin: 0;
+    font-size: 14px;
+}
+
+.garis {
+    border: 2px solid navy;
+    margin-top: 10px;
+}
+
+#judul-form {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+}
+
+.label {
+    width: 140px;
+    font-weight: bold;
+}
+
+.input {
+    width: 200px;
+    padding: 5px;
+}
+
+.input-long {
+    width: 350px;
+    padding: 5px;
+}
+
+.tombol-area {
+    margin-top: 15px;
+}
+
+.btn {
+    padding: 6px 20px;
+    margin-right: 10px;
+    border: 1px solid #333;
+}
+
+.simpan {
+    background-color: #dce6ff;
+}
+
+.batal {
+    background-color: #fdd;
+}
